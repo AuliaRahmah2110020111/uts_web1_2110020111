@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak | [NAMA] - Salon Cantik Banjar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">💇‍♀️ Salon Cantik Banjar</a>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="produk.html">Layanan</a></li>
+        <li><a href="kontak.html" class="active">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Hubungi Kami</h1>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Form Booking / Kontak</legend>
+        <label>Nama <input type="text" name="nama" required></label>
+        <label>Email <input type="email" name="email" required></label>
+        <label>Layanan yang Dipilih
+          <select name="subjek" required>
+            <option value="">-- Pilih Layanan --</option>
+            <option>Potong Rambut</option>
+            <option>Creambath & Hair Spa</option>
+            <option>Make Up & Smoothing</option>
+          </select>
+        </label>
+        <label>Pesan / Jadwal yang Diinginkan <textarea name="pesan" rows="4" required></textarea></label>
+        <button type="submit" class="btn">KIRIM</button>
+        <button type="reset" class="btn-outline">Reset</button>
+      </fieldset>
+    </form>
+
+    <h2>Daftar Harga Layanan</h2>
+    <table>
+      <thead>
+        <tr><th>Layanan</th><th>Harga</th><th>Durasi</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Potong Rambut</td><td>Rp 30.000</td><td rowspan="2">30 - 60 Menit</td></tr>
+        <tr><td>Creambath & Hair Spa</td><td>Rp 50.000</td></tr>
+        <tr><td colspan="2">Paket Lengkap (Potong + Creambath + Make Up)</td><td>Rp 150.000</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Lokasi Kami</h2>
+    <p>Alamat Salon Cantik Banjar - Banjarmasin, Kalimantan Selatan</p>
+    <iframe src="https://maps.google.com/maps?q=https://maps.app.goo.gl/oBRkGSTt9ejsXHkY6&output=embed" width="100%" height="300" style="border:0" loading="lazy" title="Peta Lokasi Salon Cantik Banjar"></iframe>
+    <p style="margin-top:10px;">
+      <a href="https://maps.app.goo.gl/oBRkGSTt9ejsXHkY6?g_st=iw" target="_blank" class="btn">📍 Buka di Google Maps</a>
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aulia Rahmah - 2110020111 - 3ASINONREG</p>
+  </footer>
+</body>
+</html>
